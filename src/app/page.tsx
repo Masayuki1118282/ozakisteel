@@ -20,7 +20,10 @@ export default function Home() {
           <p className="text-gold text-sm tracking-widest uppercase font-bold mb-4">
             岐阜県大垣市 ｜ 鉄筋工事専門業者
           </p>
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6" style={{ fontFamily: 'Noto Serif JP, serif' }}>
+          <h1
+            className="text-4xl md:text-5xl lg:text-6xl leading-tight mb-6"
+            style={{ fontFamily: '"Noto Serif JP", serif', fontWeight: 300, letterSpacing: '0.15em' }}
+          >
             誠実な仕事が、<br className="hidden md:block" />
             信頼をつくる。
           </h1>
@@ -142,11 +145,11 @@ export default function Home() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <ScrollReveal>
             <p className="section-subtitle text-center">Our Philosophy</p>
-            <h2 className="text-3xl md:text-4xl font-bold mb-8" style={{ fontFamily: 'Noto Serif JP, serif' }}>
+            <h2 className="text-3xl md:text-4xl font-bold mb-8">
               企業理念
             </h2>
             <div className="w-16 h-0.5 bg-gold mx-auto mb-10" />
-            <blockquote className="text-xl md:text-2xl leading-relaxed text-steel-100 mb-8" style={{ fontFamily: 'Noto Serif JP, serif' }}>
+            <blockquote className="text-xl md:text-2xl leading-relaxed text-steel-100 mb-8">
               「誠実な仕事が信頼をつくる」
             </blockquote>
             <p className="text-steel-300 leading-relaxed max-w-2xl mx-auto">

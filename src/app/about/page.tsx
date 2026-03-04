@@ -14,7 +14,7 @@ export default function AboutPage() {
       <section className="page-hero">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <p className="text-gold text-sm tracking-widest uppercase font-bold mb-3">About</p>
-          <h1 className="text-4xl md:text-5xl font-bold" style={{ fontFamily: 'Noto Serif JP, serif' }}>
+          <h1 className="text-4xl md:text-5xl font-bold">
             私たちについて
           </h1>
         </div>
@@ -27,7 +27,7 @@ export default function AboutPage() {
             <p className="section-subtitle">Our Mission</p>
             <h2 className="section-title mb-8">企業理念</h2>
             <div className="w-16 h-0.5 bg-gold mb-10" />
-            <blockquote className="text-2xl md:text-3xl font-bold text-navy mb-8 leading-relaxed" style={{ fontFamily: 'Noto Serif JP, serif' }}>
+            <blockquote className="text-2xl md:text-3xl font-bold text-navy mb-8 leading-relaxed">
               「誠実な仕事が信頼をつくる」
             </blockquote>
             <p className="text-steel-500 leading-relaxed text-lg">
@@ -119,7 +119,7 @@ export default function AboutPage() {
       {/* CTA */}
       <section className="py-20 bg-navy text-white text-center">
         <div className="max-w-2xl mx-auto px-4">
-          <h2 className="text-2xl md:text-3xl font-bold mb-6" style={{ fontFamily: 'Noto Serif JP, serif' }}>
+          <h2 className="text-2xl md:text-3xl font-bold mb-6">
             鉄筋工事のご相談はOZAKISTEELへ
           </h2>
           <p className="text-steel-300 mb-8">

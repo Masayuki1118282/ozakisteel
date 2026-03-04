@@ -68,7 +68,7 @@ export default function ContactPage() {
       <section className="page-hero">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <p className="text-gold text-sm tracking-widest uppercase font-bold mb-3">Contact</p>
-          <h1 className="text-4xl md:text-5xl font-bold" style={{ fontFamily: 'Noto Serif JP, serif' }}>
+          <h1 className="text-4xl md:text-5xl font-bold">
             お問い合わせ
           </h1>
         </div>

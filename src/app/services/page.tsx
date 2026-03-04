@@ -72,7 +72,7 @@ export default function ServicesPage() {
       <section className="page-hero">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <p className="text-gold text-sm tracking-widest uppercase font-bold mb-3">Services</p>
-          <h1 className="text-4xl md:text-5xl font-bold" style={{ fontFamily: 'Noto Serif JP, serif' }}>
+          <h1 className="text-4xl md:text-5xl font-bold">
             事業内容
           </h1>
         </div>

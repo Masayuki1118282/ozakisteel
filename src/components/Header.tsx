@@ -21,7 +21,7 @@ export default function Header() {
         <div className="flex items-center justify-between h-16 md:h-20">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2">
-            <span className="text-xl md:text-2xl font-bold text-navy" style={{ fontFamily: 'Noto Serif JP, serif' }}>
+            <span className="text-xl md:text-2xl font-bold text-navy">
               OZAKI<span className="text-gold">STEEL</span>
             </span>
           </Link>

@@ -3,6 +3,7 @@ import './globals.css'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import SpFixedCTA from '@/components/SpFixedCTA'
+import SplashScreen from '@/components/SplashScreen'
 
 export const metadata: Metadata = {
   title: '鉄筋工事・鉄筋加工なら株式会社OZAKISTEEL｜岐阜県大垣市',
@@ -42,6 +43,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
       </head>
       <body className="pb-16 lg:pb-0">
+        <SplashScreen />
         <Header />
         <main className="pt-16 md:pt-20">{children}</main>
         <Footer />

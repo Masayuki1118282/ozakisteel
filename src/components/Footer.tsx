@@ -7,7 +7,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
           {/* Brand */}
           <div>
-            <div className="text-2xl font-bold mb-4" style={{ fontFamily: 'Noto Serif JP, serif' }}>
+            <div className="text-2xl font-bold mb-4">
               OZAKI<span className="text-gold">STEEL</span>
             </div>
             <p className="text-steel-300 text-sm leading-relaxed">

@@ -24,7 +24,7 @@ export default function CompanyPage() {
       <section className="page-hero">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <p className="text-gold text-sm tracking-widest uppercase font-bold mb-3">Company</p>
-          <h1 className="text-4xl md:text-5xl font-bold" style={{ fontFamily: 'Noto Serif JP, serif' }}>
+          <h1 className="text-4xl md:text-5xl font-bold">
             会社概要
           </h1>
         </div>
@@ -37,7 +37,7 @@ export default function CompanyPage() {
             <p className="section-subtitle">Philosophy</p>
             <h2 className="section-title mb-8">企業理念</h2>
             <div className="w-16 h-0.5 bg-gold mb-10" />
-            <blockquote className="text-2xl font-bold text-navy mb-6" style={{ fontFamily: 'Noto Serif JP, serif' }}>
+            <blockquote className="text-2xl font-bold text-navy mb-6">
               「誠実な仕事が信頼をつくる」
             </blockquote>
             <p className="text-steel-500 leading-relaxed">

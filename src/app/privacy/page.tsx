@@ -10,7 +10,7 @@ export default function PrivacyPage() {
     <>
       <section className="page-hero">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h1 className="text-4xl md:text-5xl font-bold" style={{ fontFamily: 'Noto Serif JP, serif' }}>
+          <h1 className="text-4xl md:text-5xl font-bold">
             プライバシーポリシー
           </h1>
         </div>
